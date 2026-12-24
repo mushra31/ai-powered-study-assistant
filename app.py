@@ -26,7 +26,7 @@ def study_assistant(user_question,personality):
   )
   return response.text
 
-  demo=gr.Interface(
+demo=gr.Interface(
   fn=study_assistant,
   inputs=[gr.Textbox(lines=4,placeholder="Ask a Question",label="Question"),
           gr.Radio(choices=list(personalities.keys()),value="Friendly",label="Personality")],
