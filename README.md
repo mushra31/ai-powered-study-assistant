@@ -8,7 +8,7 @@ The application uses Google's Gemini 3.5 Flash Lite model to generate responses 
 
 ## Live Demo
 
-[Try the Study Assistant](https://ai-powered-study-assistant-1-7oq6.onrender.com/)
+[Click here to try the Study Assistant](https://ai-powered-study-assistant-1-7oq6.onrender.com/)
 
 ## Features
 
